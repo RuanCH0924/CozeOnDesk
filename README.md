@@ -8,7 +8,6 @@
 > **这意味着：**
 >
 > - 不再提供功能更新、Bug 修复或 Pull Request 审核
-> - 现有 Issues 将被关闭，仓库即将归档
 > - 如果你希望继续开发，欢迎 Fork 本仓库自行维护
 
 一个全屏的 Coze AI 聊天客户端，基于 React、TypeScript 和 Vite 构建。
