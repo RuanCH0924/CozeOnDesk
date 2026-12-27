@@ -4,13 +4,13 @@
   "description": "A modern, feature-rich chat client for Coze AI",
   "private": false,
   "type": "module",
-  "homepage": "https://github.com/your-github-username/cozeondesk#readme",
+  "homepage": "https://github.com/RuanCH0924/CozeOnDesk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-github-username/cozeondesk.git"
+    "url": "https://github.com/RuanCH0924/CozeOnDesk.git"
   },
   "bugs": {
-    "url": "https://github.com/your-github-username/cozeondesk/issues"
+    "url": "https://github.com/RuanCH0924/CozeOnDesk/issues"
   },
   "keywords": [
     "coze",
